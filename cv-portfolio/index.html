@@ -1,0 +1,127 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio personnel de Yasmine Sehli">
+    <title>Yasmine Sehli | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#accueil" class="logo">YS.</a>
+
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#formation">Formation</a></li>
+                <li><a href="#competences">Compétences</a></li>
+                <li><a href="#projets">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="theme-button">Mode sombre</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="accueil" class="hero">
+            <div>
+                <p class="subtitle">Bienvenue sur mon portfolio</p>
+                <h1>Bonjour, je suis Yasmine Sehli</h1>
+                <h2>Étudiante en Informatique de Gestion</h2>
+                <p>
+                    Spécialisée en Business Intelligence à l'ESEN Manouba.
+                    Je m'intéresse à l'analyse des données,
+                    à la technologie et à la mode.
+                </p>
+                <a href="#projets" class="btn">Découvrir mes projets</a>
+            </div>
+        </section>
+
+        <section id="formation" class="section">
+            <h2>Ma formation</h2>
+
+            <article class="card">
+                <h3>ESEN Manouba</h3>
+                <p>Informatique de Gestion - Business Intelligence</p>
+                <p>Formation en bases de données, SQL, Python,
+                   Data Warehousing et Business Intelligence.</p>
+            </article>
+
+            <article class="card">
+                <h3>GoMyCode</h3>
+                <p>Formation en Power BI</p>
+                <p>Apprentissage de Power Query, DAX
+                   et visualisation des données.</p>
+            </article>
+        </section>
+
+        <section id="competences" class="section">
+            <h2>Mes compétences</h2>
+
+            <div class="skills">
+                <article class="card">
+                    <h3>Programmation</h3>
+                    <p>Python, SQL, HTML, CSS</p>
+                </article>
+
+                <article class="card">
+                    <h3>Data & BI</h3>
+                    <p>Power BI, DAX, Power Query,
+                       Data Warehousing</p>
+                </article>
+
+                <article class="card">
+                    <h3>Compétences personnelles</h3>
+                    <p>Créativité, curiosité,
+                       esprit analytique et organisation</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="projets" class="section">
+            <h2>Mes projets</h2>
+
+            <article class="card">
+                <h3>Spotify Song Analysis</h3>
+                <p>
+                    Analyse de données musicales à travers
+                    un tableau de bord interactif réalisé avec Power BI.
+                </p>
+            </article>
+        </section>
+
+        <section id="contact" class="section">
+            <h2>Me contacter</h2>
+
+            <form id="contact-form">
+                <label for="name">Nom :</label>
+                <input type="text" id="name" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" required></textarea>
+
+                <button type="submit">Envoyer</button>
+                <p id="form-message"></p>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Yasmine Sehli - Mon Portfolio</p>
+    </footer>
+
+    <button id="top-button">↑</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
