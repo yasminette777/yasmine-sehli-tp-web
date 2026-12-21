@@ -11,3 +11,147 @@ body {
     background-color: #fffaf5;
     color: #333;
 }
+
+/* En-tête */
+header {
+    background-color: #263b2d;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #d6b77a;
+}
+
+/* Sections */
+section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+section h2 {
+    color: #263b2d;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+section p {
+    line-height: 1.8;
+}
+
+/* Accueil */
+#accueil {
+    background-color: #eee8dc;
+    padding: 100px 20px;
+}
+
+#accueil h2 {
+    font-size: 36px;
+}
+
+/* Menu */
+#menu {
+    background-color: #fffaf5;
+}
+
+#menu article {
+    display: inline-block;
+    background-color: white;
+    padding: 25px;
+    margin: 15px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+#menu article h3 {
+    color: #263b2d;
+    margin-bottom: 15px;
+}
+
+/* À propos */
+#apropos {
+    background-color: #eee8dc;
+}
+
+/* Formulaire */
+#reservation {
+    background-color: #fffaf5;
+}
+
+form {
+    max-width: 400px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    text-align: left;
+}
+
+form input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    background-color: #263b2d;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #49634e;
+}
+
+/* Pied de page */
+footer {
+    background-color: #263b2d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Adaptation aux téléphones */
+@media (max-width: 600px) {
+
+    nav ul {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    #accueil h2 {
+        font-size: 27px;
+    }
+
+    #menu article {
+        width: 90%;
+        margin: 10px auto;
+    }
+}
