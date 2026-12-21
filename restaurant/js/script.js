@@ -1,0 +1,1 @@
+// JavaScript du site restaurant
