@@ -64,18 +64,21 @@ section p {
 /* ACCUEIL */
 #accueil {
     background-color: #eee8dc;
-    padding: 50px 20px;
+    padding: 45px 20px;
 }
 
 #accueil h2 {
     font-size: 34px;
 }
 
+/* PHOTO D'ACCUEIL */
 #accueil img {
     display: block;
-    width: 100%;
-    max-width: 500px;
+    width: auto;
+    max-width: 90%;
     height: auto;
+    max-height: 400px;
+    object-fit: contain;
     margin: 25px auto 0;
     border-radius: 12px;
 }
@@ -192,6 +195,7 @@ footer p {
 
 /* TELEPHONES */
 @media (max-width: 700px) {
+
     nav ul {
         flex-direction: column;
         gap: 15px;
@@ -202,9 +206,10 @@ footer p {
     }
 
     #accueil img {
-        width: 100%;
-        max-width: 450px;
+        width: auto;
+        max-width: 95%;
         height: auto;
+        max-height: 300px;
     }
 
     .menu-container {
@@ -215,3 +220,4 @@ footer p {
         height: 230px;
     }
 }
+
