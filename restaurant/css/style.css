@@ -191,3 +191,29 @@ footer {
         width: 90%;
     }
 }
+/* Image principale de l'accueil */
+#accueil img {
+    display: block;
+    width: 85%;
+    max-width: 850px;
+    height: 350px;
+    object-fit: cover;
+    margin: 25px auto 0;
+    border-radius: 12px;
+}
+
+/* Images des plats */
+#menu article img {
+    display: block;
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+    margin-bottom: 15px;
+    border-radius: 10px;
+}
+
+/* Cartes du menu */
+#menu article {
+    width: 280px;
+    overflow: hidden;
+}
