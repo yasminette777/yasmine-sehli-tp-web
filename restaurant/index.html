@@ -5,9 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Maison Olive - Restaurant</title>
-
     <link rel="stylesheet" href="css/style.css">
 </head>
 
@@ -27,50 +25,86 @@
         </nav>
     </header>
 
-    <!-- Accueil -->
     <main>
 
+        <!-- Section Accueil -->
         <section id="accueil">
+
             <h2>Bienvenue chez Maison Olive</h2>
-            <p>Une expérience culinaire unique et savoureuse.</p>
+
+            <p>
+                Une expérience culinaire unique,
+                inspirée des saveurs méditerranéennes.
+            </p>
+
+            <img src="images/restaurant.jpg"
+                 alt="Restaurant Maison Olive">
+
         </section>
 
-        <!-- Menu -->
+        <!-- Section Menu -->
         <section id="menu">
+
             <h2>Notre Menu</h2>
 
-            <article>
-                <h3>Pizza Margherita</h3>
-                <p>Tomate, mozzarella et basilic.</p>
-                <p>Prix : 18 DT</p>
-            </article>
+            <div class="menu-container">
 
-            <article>
-                <h3>Pâtes Carbonara</h3>
-                <p>Pâtes, crème et parmesan.</p>
-                <p>Prix : 22 DT</p>
-            </article>
+                <!-- Pizza -->
+                <article>
+                    <img src="images/pizza.jpg"
+                         alt="Pizza Margherita">
 
-            <article>
-                <h3>Salade César</h3>
-                <p>Poulet, salade et sauce César.</p>
-                <p>Prix : 16 DT</p>
-            </article>
+                    <h3>Pizza Margherita</h3>
+
+                    <p>Tomate, mozzarella et basilic.</p>
+
+                    <p>Prix : 18 DT</p>
+                </article>
+
+                <!-- Pâtes -->
+                <article>
+                    <img src="images/pasta.jpg"
+                         alt="Pâtes Carbonara">
+
+                    <h3>Pâtes Carbonara</h3>
+
+                    <p>Pâtes, crème et parmesan.</p>
+
+                    <p>Prix : 22 DT</p>
+                </article>
+
+                <!-- Salade -->
+                <article>
+                    <img src="images/salad.jpg"
+                         alt="Salade César">
+
+                    <h3>Salade César</h3>
+
+                    <p>Poulet, salade et sauce César.</p>
+
+                    <p>Prix : 16 DT</p>
+                </article>
+
+            </div>
 
         </section>
 
-        <!-- À propos -->
+        <!-- Section À propos -->
         <section id="apropos">
+
             <h2>À propos de nous</h2>
+
             <p>
                 Maison Olive vous accueille dans un cadre
                 chaleureux pour découvrir une cuisine
-                délicieuse et préparée avec soin.
+                méditerranéenne délicieuse et préparée avec soin.
             </p>
+
         </section>
 
-        <!-- Réservation -->
+        <!-- Section Réservation -->
         <section id="reservation">
+
             <h2>Réservez votre table</h2>
 
             <form id="reservationForm">
@@ -81,24 +115,36 @@
                 <label for="date">Date :</label>
                 <input type="date" id="date" required>
 
-                <label for="personnes">Nombre de personnes :</label>
-                <input type="number" id="personnes" min="1" required>
+                <label for="personnes">
+                    Nombre de personnes :
+                </label>
+
+                <input type="number"
+                       id="personnes"
+                       min="1"
+                       required>
 
                 <button type="submit">Réserver</button>
 
             </form>
+
         </section>
 
     </main>
 
     <!-- Pied de page -->
     <footer>
+
         <p>Maison Olive - Tous droits réservés</p>
+
         <p>Horaires : 12h00 - 23h00</p>
+
         <p>Contact : maisonolive@email.com</p>
+
     </footer>
 
     <script src="js/script.js"></script>
 
 </body>
 </html>
+
