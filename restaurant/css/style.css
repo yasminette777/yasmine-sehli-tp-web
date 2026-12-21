@@ -1,5 +1,5 @@
 
-/* Style général */
+/* STYLE GENERAL */
 * {
     margin: 0;
     padding: 0;
@@ -10,9 +10,14 @@ body {
     font-family: Arial, sans-serif;
     background-color: #fffaf5;
     color: #333;
+    overflow-x: hidden;
 }
 
-/* En-tête */
+img {
+    max-width: 100%;
+}
+
+/* EN-TETE */
 header {
     background-color: #263b2d;
     color: white;
@@ -25,7 +30,7 @@ header h1 {
     margin-bottom: 20px;
 }
 
-/* Navigation */
+/* NAVIGATION */
 nav ul {
     list-style: none;
     display: flex;
@@ -37,21 +42,22 @@ nav a {
     color: white;
     text-decoration: none;
     font-size: 16px;
+    transition: color 0.3s;
 }
 
 nav a:hover {
     color: #d6b77a;
 }
 
-/* Sections */
+/* SECTIONS */
 section {
-    padding: 50px 20px;
+    padding: 60px 20px;
     text-align: center;
 }
 
 section h2 {
     color: #263b2d;
-    font-size: 28px;
+    font-size: 30px;
     margin-bottom: 20px;
 }
 
@@ -59,41 +65,44 @@ section p {
     line-height: 1.8;
 }
 
-/* Accueil */
+/* ACCUEIL */
 #accueil {
     background-color: #eee8dc;
-    padding: 70px 20px;
+    padding: 45px 20px;
 }
 
 #accueil h2 {
-    font-size: 36px;
+    font-size: 34px;
 }
 
 #accueil img {
-    width: 80%;
-    max-width: 900px;
-    height: 400px;
+    display: block;
+    width: 65%;
+    max-width: 600px;
+    height: 250px;
     object-fit: cover;
+    margin: 25px auto 0;
     border-radius: 12px;
-    margin-top: 30px;
 }
 
-/* Menu */
+/* MENU */
 #menu {
     background-color: #fffaf5;
 }
 
 .menu-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 280px));
     justify-content: center;
-    flex-wrap: wrap;
     gap: 25px;
     margin-top: 30px;
 }
 
+/* CARTES DES PLATS */
 #menu article {
+    width: 100%;
+    min-width: 0;
     background-color: white;
-    width: 280px;
     padding: 15px;
     border-radius: 12px;
     box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
@@ -101,13 +110,16 @@ section p {
 }
 
 #menu article:hover {
-    transform: translateY(-8px);
+    transform: translateY(-6px);
 }
 
+/* PHOTOS DES PLATS */
 #menu article img {
+    display: block;
     width: 100%;
-    height: 190px;
-    object-fit: cover;
+    height: 180px;
+    object-fit: contain;
+    background-color: #f1eee7;
     border-radius: 10px;
     margin-bottom: 15px;
 }
@@ -121,12 +133,12 @@ section p {
     margin-bottom: 8px;
 }
 
-/* À propos */
+/* A PROPOS */
 #apropos {
     background-color: #eee8dc;
 }
 
-/* Formulaire */
+/* RESERVATION */
 #reservation {
     background-color: #fffaf5;
 }
@@ -156,13 +168,14 @@ form button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    transition: background-color 0.3s;
 }
 
 form button:hover {
     background-color: #49634e;
 }
 
-/* Pied de page */
+/* PIED DE PAGE */
 footer {
     background-color: #263b2d;
     color: white;
@@ -170,8 +183,12 @@ footer {
     padding: 25px;
 }
 
-/* Adaptation aux téléphones */
-@media (max-width: 600px) {
+footer p {
+    margin: 8px;
+}
+
+/* VERSION TELEPHONE */
+@media (max-width: 700px) {
 
     nav ul {
         flex-direction: column;
@@ -184,40 +201,15 @@ footer {
 
     #accueil img {
         width: 100%;
-        height: 250px;
+        height: 200px;
     }
 
-    #menu article {
-        width: 90%;
+    .menu-container {
+        grid-template-columns: minmax(0, 350px);
     }
-}
 
-/* Correction de la taille des images */
-
-/* Image principale de l'accueil */
-#accueil img {
-    display: block;
-    width: 85%;
-    max-width: 850px;
-    height: 350px;
-    object-fit: cover;
-    margin: 25px auto 0;
-    border-radius: 12px;
-}
-
-/* Images des plats */
-#menu article img {
-    display: block;
-    width: 100%;
-    height: 180px;
-    object-fit: contain;
-    margin-bottom: 15px;
-    border-radius: 10px;
-}
-
-/* Cartes du menu */
-#menu article {
-    width: 280px;
-    overflow: hidden;
+    #menu article img {
+        height: 200px;
+    }
 }
 
