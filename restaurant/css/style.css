@@ -191,6 +191,9 @@ footer {
         width: 90%;
     }
 }
+
+/* Correction de la taille des images */
+
 /* Image principale de l'accueil */
 #accueil img {
     display: block;
@@ -217,3 +220,4 @@ footer {
     width: 280px;
     overflow: hidden;
 }
+
