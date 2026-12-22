@@ -1,26 +1,94 @@
 
 <!DOCTYPE html>
 <html lang="fr">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Mes projets Web</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>Mes projets Web</h1>
+    <header class="hero">
+        <div class="hero-content">
+            <p class="welcome">MON UNIVERS DIGITAL</p>
+            <h1>Mes projets Web <span>♡</span></h1>
+            <p class="intro">
+                Bienvenue dans mon espace de programmation Web.
+                Découvrez mes réalisations et mes projets.
+            </p>
+            <a href="#projects" class="hero-button">Découvrir mes projets</a>
+        </div>
+    </header>
 
-    <p>Bienvenue dans mon espace de programmation Web.</p>
+    <main id="projects">
 
-    <h2>Liste des projets</h2>
+        <section class="projects-section">
 
-    <ul>
-        <li><a href="cv-portfolio/index.html">CV Portfolio</a></li>
-        <li><a href="convertisseur/index.html">Convertisseur</a></li>
-        <li><a href="restaurant/index.html">Restaurant</a></li>
-        <li><a href="todo-list/index.html">To-Do List</a></li>
-        <li><a href="pierre-feuille-ciseaux/index.html">Pierre, Feuille, Ciseaux</a></li>
-    </ul>
+            <div class="section-heading">
+                <p class="small-title">MES RÉALISATIONS</p>
+                <h2>Explorez mes projets</h2>
+                <p>Une collection de projets réalisés dans le cadre de mon apprentissage.</p>
+            </div>
+
+            <div class="search-box">
+                <input type="text" id="searchInput"
+                    placeholder="Rechercher un projet...">
+            </div>
+
+            <div class="project-grid" id="projectGrid">
+
+                <div class="project-card">
+                    <div class="project-icon">✿</div>
+                    <h3>CV Portfolio</h3>
+                    <p>Un espace personnel pour présenter mon profil, mes compétences et mon parcours.</p>
+                    <a href="cv-portfolio/index.html">Voir le projet →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">⇄</div>
+                    <h3>Convertisseur</h3>
+                    <p>Un outil pratique pour effectuer des conversions facilement.</p>
+                    <a href="convertisseur/index.html">Voir le projet →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">☕</div>
+                    <h3>Restaurant</h3>
+                    <p>Un site web élégant pour découvrir un restaurant et son univers culinaire.</p>
+                    <a href="restaurant/index.html">Voir le projet →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">♡</div>
+                    <h3>To-Do List</h3>
+                    <p>Une application simple pour organiser les tâches et gérer les activités quotidiennes.</p>
+                    <a href="todo-list/index.html">Voir le projet →</a>
+                </div>
+
+                <div class="project-card">
+                    <div class="project-icon">✂</div>
+                    <h3>Pierre, Feuille, Ciseaux</h3>
+                    <p>Un petit jeu interactif pour jouer contre l'ordinateur.</p>
+                    <a href="pierre-feuille-ciseaux/index.html">Voir le projet →</a>
+                </div>
+
+            </div>
+
+            <p id="noResult">Aucun projet trouvé.</p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <h3>Merci pour votre visite ♡</h3>
+        <p>Mon espace de programmation Web</p>
+    </footer>
+
+    <script src="script.js"></script>
 
 </body>
 </html>
