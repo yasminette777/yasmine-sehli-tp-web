@@ -1,1 +1,57 @@
 
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My To-Do List</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>My To-Do List ♡</h1>
+        <p>Organise tes journées, une tâche à la fois.</p>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <img src="images/workspace.jpg" alt="Espace de travail organisé">
+        </section>
+
+        <section class="todo-container">
+
+            <h2>Mes tâches</h2>
+
+            <div class="task-input">
+                <input type="text" id="taskInput"
+                       placeholder="Ajouter une nouvelle tâche...">
+
+                <button id="addButton">+ Ajouter</button>
+            </div>
+
+            <p id="taskCount">0 tâche restante</p>
+
+            <ul id="taskList"></ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <img src="images/notebook.jpg" alt="Carnet de notes">
+                <h3>Aucune tâche pour le moment !</h3>
+                <p>Ajoute une tâche pour commencer ♡</p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Stay organized. Stay productive. ♡</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
+
