@@ -1,0 +1,58 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pierre Feuille Ciseaux</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Pierre - Feuille - Ciseaux</h1>
+        <p>Jouez contre l'ordinateur !</p>
+    </header>
+
+    <main>
+        <section class="game">
+
+            <h2>Choisissez votre coup</h2>
+
+            <div class="choices">
+                <button class="choice" data-choice="pierre">✊ Pierre</button>
+                <button class="choice" data-choice="feuille">✋ Feuille</button>
+                <button class="choice" data-choice="ciseaux">✌️ Ciseaux</button>
+            </div>
+
+            <div class="results">
+                <p>Votre choix : <span id="playerChoice">-</span></p>
+                <p>Choix de l'ordinateur : <span id="computerChoice">-</span></p>
+            </div>
+
+            <h2 id="message">Faites votre choix !</h2>
+
+            <div class="score">
+                <div>
+                    <h3>Joueur</h3>
+                    <p id="playerScore">0</p>
+                </div>
+
+                <div>
+                    <h3>Ordinateur</h3>
+                    <p id="computerScore">0</p>
+                </div>
+            </div>
+
+            <button id="reset">Rejouer / Réinitialiser</button>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Mini-projet 5 - Programmation Web</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
