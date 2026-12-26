@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f1ed;
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background: #34495e;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+.game {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 35px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.game h2 {
+    color: #34495e;
+    margin-bottom: 25px;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.choice {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 8px;
+    background: #34495e;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.choice:hover {
+    background: #526b84;
+    transform: translateY(-3px);
+}
+
+.results {
+    background: #f4f1ed;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    line-height: 2;
+}
+
+#message {
+    color: #b47b45;
+    margin-bottom: 25px;
+}
+
+.score {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.score h3 {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+.score p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#reset {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 8px;
+    background: #b47b45;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reset:hover {
+    background: #956237;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #34495e;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .game {
+        padding: 22px 15px;
+    }
+
+    .choice {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
