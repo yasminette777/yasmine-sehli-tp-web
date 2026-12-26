@@ -6,23 +6,28 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background: #f4f1ed;
-    color: #333;
+    font-family: 'Arial', sans-serif;
+    background: #fff5f5;
+    color: #51404b;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
 }
 
 header {
-    background: #34495e;
+    background: #d98fa3;
     color: white;
     text-align: center;
-    padding: 30px 15px;
+    padding: 35px 15px;
 }
 
 header h1 {
     margin-bottom: 10px;
+    font-size: 30px;
+}
+
+header p {
+    font-size: 16px;
 }
 
 main {
@@ -30,58 +35,66 @@ main {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 30px 15px;
+    padding: 40px 15px;
 }
 
 .game {
-    background: white;
+    background: #ffffff;
     width: 100%;
     max-width: 600px;
-    padding: 35px;
-    border-radius: 12px;
+    padding: 40px 30px;
+    border-radius: 20px;
     text-align: center;
-    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 8px 25px rgba(180, 110, 135, 0.12);
 }
 
 .game h2 {
-    color: #34495e;
+    color: #a85d78;
     margin-bottom: 25px;
 }
 
 .choices {
     display: flex;
     justify-content: center;
-    gap: 12px;
+    gap: 15px;
     flex-wrap: wrap;
     margin-bottom: 30px;
 }
 
 .choice {
-    padding: 15px 20px;
-    border: none;
-    border-radius: 8px;
-    background: #34495e;
-    color: white;
+    padding: 16px 22px;
+    border: 2px solid #e9b9c8;
+    border-radius: 12px;
+    background: #fff0f3;
+    color: #99536e;
     font-size: 16px;
+    font-weight: bold;
     cursor: pointer;
     transition: 0.3s;
 }
 
 .choice:hover {
-    background: #526b84;
-    transform: translateY(-3px);
+    background: #d98fa3;
+    color: white;
+    border-color: #d98fa3;
+    transform: translateY(-4px);
 }
 
 .results {
-    background: #f4f1ed;
-    padding: 18px;
-    border-radius: 8px;
+    background: #fff5f5;
+    padding: 20px;
+    border-radius: 12px;
     margin-bottom: 25px;
-    line-height: 2;
+    line-height: 2.2;
+}
+
+.results span {
+    color: #bd718c;
+    font-weight: bold;
 }
 
 #message {
-    color: #b47b45;
+    color: #bd718c;
     margin-bottom: 25px;
 }
 
@@ -89,23 +102,27 @@ main {
     display: flex;
     justify-content: space-around;
     margin-bottom: 30px;
+    background: #fff8f8;
+    padding: 20px;
+    border-radius: 12px;
 }
 
 .score h3 {
-    color: #34495e;
+    color: #a85d78;
     margin-bottom: 10px;
 }
 
 .score p {
-    font-size: 30px;
+    font-size: 32px;
     font-weight: bold;
+    color: #d98fa3;
 }
 
 #reset {
-    padding: 12px 22px;
+    padding: 14px 25px;
     border: none;
-    border-radius: 8px;
-    background: #b47b45;
+    border-radius: 10px;
+    background: #a85d78;
     color: white;
     font-size: 15px;
     cursor: pointer;
@@ -113,23 +130,28 @@ main {
 }
 
 #reset:hover {
-    background: #956237;
+    background: #85435d;
+    transform: scale(1.04);
 }
 
 footer {
     text-align: center;
-    padding: 20px;
-    background: #34495e;
+    padding: 22px;
+    background: #d98fa3;
     color: white;
 }
 
 @media (max-width: 480px) {
     .game {
-        padding: 22px 15px;
+        padding: 25px 15px;
+    }
+
+    .game h2 {
+        font-size: 20px;
     }
 
     .choice {
-        padding: 12px;
+        padding: 13px 15px;
         font-size: 14px;
     }
 }
